@@ -15,7 +15,7 @@ import {
 
 import ExpenseChart from "./components/ExpenseChart";
 import MonthlyChart from "./components/MonthlyChart";
-import "./styles/Dashboard.css";
+import "./styles/dashboard.css";
 
 // Today's date in local timezone
 const getTodayDate = () => {
